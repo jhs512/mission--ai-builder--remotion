@@ -1,0 +1,17 @@
+export const LOGOS = {
+	DOCKER: "https://www.vectorlogo.zone/logos/docker/docker-icon.svg",
+	LINUX: "https://www.vectorlogo.zone/logos/linux/linux-icon.svg",
+	MACOS: "https://www.vectorlogo.zone/logos/apple/apple-icon.svg",
+	WINDOWS: "https://www.vectorlogo.zone/logos/microsoft/microsoft-icon.svg",
+	MYSQL: "https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg",
+	REDIS: "https://www.vectorlogo.zone/logos/redis/redis-icon.svg",
+	NGINX: "https://www.vectorlogo.zone/logos/nginx/nginx-icon.svg",
+	NODEJS: "https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg",
+	CHROME: "https://www.vectorlogo.zone/logos/google_chrome/google_chrome-icon.svg",
+	NOTION: "https://upload.wikimedia.org/wikipedia/commons/4/45/Notion_app_logo.png",
+	KAKAOTALK: "https://static.cdnlogo.com/logos/k/70/kakaotalk.svg",
+	ZOOM: "https://www.vectorlogo.zone/logos/zoomus/zoomus-icon.svg",
+	SLACK: "https://www.vectorlogo.zone/logos/slack/slack-icon.svg",
+	SPRINGBOOT: "https://www.vectorlogo.zone/logos/springio/springio-icon.svg",
+	UBUNTU: "https://www.vectorlogo.zone/logos/ubuntu/ubuntu-icon.svg",
+};

@@ -1,3 +1,1 @@
-# 과제 제출방법
-- 리포지터리 FORK 후 PR 보내주세요.
-- PR명 : `[BE12]홍길동`
+https://youtu.be/jXrcO5XJMu0

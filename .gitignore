@@ -1,0 +1,24 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# AI / editor tool configs
+.agents/
+.claude/
+.cursor/
+.gemini/
+.github/
+
+# Personal reference docs
+TECH_REFERENCE.md
+#1README.md
+claude.md
+# Generated audio files
+public/audio/
+
+# package-lock (pnpm 프로젝트)
+package-lock.json

@@ -1,0 +1,33 @@
+{
+  "name": "mission--ai-builder--remotion",
+  "version": "1.0.0",
+  "description": "- 리포지터리 FORK 후 PR 보내주세요. - PR명 : `[BE12]홍길동`",
+  "main": "index.js",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render TcpIpShorts out/TcpIpShorts.mp4",
+    "render": "remotion render TcpIpShorts out/TcpIpShorts.mp4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/han95white/mission--ai-builder--remotion.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/han95white/mission--ai-builder--remotion/issues"
+  },
+  "homepage": "https://github.com/han95white/mission--ai-builder--remotion#readme",
+  "dependencies": {
+    "@remotion/cli": "^4.0.462",
+    "@remotion/player": "^4.0.462",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "remotion": "^4.0.462",
+    "typescript": "^6.0.3"
+  }
+}
